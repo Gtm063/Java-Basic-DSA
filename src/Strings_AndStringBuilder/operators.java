@@ -24,6 +24,6 @@ public class operators {
 
         //!! "+" operator only defined to primitive or any one of the value is string
         System.out.println(new Integer(56)+""+new ArrayList<>());
-        //here,"+" only works as there is a empty string!
+        //here,"+" only works as there is an empty string!
     }
 }
